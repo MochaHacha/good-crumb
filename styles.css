@@ -157,3 +157,14 @@ h3 { font-size: clamp(23px, 2.2vw, 36px); line-height: 1.18; letter-spacing: -.0
   .sample-name img { width: 14px; height: 14px; }
   .work-gallery { grid-template-columns: 1fr; }
 }
+
+.glue-section { background: #fff; padding-bottom: clamp(42px, 6vw, 88px); }
+.glue-card { display: grid; grid-template-columns: 1fr 1fr; align-items: center; background: var(--paper); }
+.glue-card img { height: auto; }
+.glue-copy { padding: clamp(20px, 4vw, 58px); }
+.glue-copy h2 { margin: 0; font-size: clamp(28px, 3.2vw, 48px); }
+.glue-copy p { margin-top: 12px; color: var(--muted); line-height: 1.55; }
+.glue-copy a { margin-top: 8px; text-decoration: underline; }
+@media (max-width: 760px) {
+  .glue-card { grid-template-columns: 1fr; }
+}
