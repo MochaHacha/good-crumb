@@ -26,8 +26,8 @@ section[id] { scroll-margin-top: 18px; }
 
 .header, .footer { background: var(--paper); }
 .header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 82px; }
-.brand::before { content: ""; width: .45em; height: .45em; background: var(--terracotta); border-radius: 35% 18% 28% 17%; transform: rotate(-19deg); }
-.brand { display: inline-flex; align-items: center; gap: 13px; font-family: var(--serif); font-size: clamp(25px, 2.4vw, 38px); letter-spacing: -.055em; }
+.brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+.brand img { display: block; width: clamp(80px, 8vw, 105px); height: auto; mix-blend-mode: multiply; }
 
 .nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 50px); }
 .nav a, .menu-toggle, .text-link { font-size: 14px; }
