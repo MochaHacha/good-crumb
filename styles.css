@@ -91,7 +91,7 @@ h3 { font-size: clamp(23px, 2.2vw, 36px); line-height: 1.18; letter-spacing: -.0
 .sample-name { display: flex; align-items: center; gap: 8px; padding-block: 13px 17px; font: clamp(17px, 1.6vw, 26px)/1.2 var(--serif); }
 .sample-name img { width: 22px; height: 22px; border-radius: 50%; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .product-card:hover .sample-photo img { transform: scale(1.04); }
+  .product-card:hover .sample-photo img { transform: scale(1.12); }
   :is(.nav a, .hero-actions a, .icon-link, .footer .text-link):hover { scale: 1.065; }
 }
 .nav a, .hero-actions a, .icon-link, .footer .text-link { display: inline-flex; align-items: center; justify-content: center; transition: scale .2s ease, color .2s, border-color .2s; }
